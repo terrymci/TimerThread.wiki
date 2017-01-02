@@ -1,5 +1,6 @@
 Welcome to the TimerThread wiki!
 
+
 January 2, 2017
 
 This is a C# adaptation of the same essential set of classes I made in Visual C++ several years ago for use in serial communications that required several different timers of varying delays, periods, repetitions, etc.  Using the normal Windows "WM_TIMER" based timer mechanisms was not a good choice for that. I needed a way to very quickly add new timers and have cleanly separated handling code for each. In the C++ version, I had a "mailbox" object that could either be set up with "callback" (a specific interface function implementation), or a specific user-defined window messages posted to the main Windows application thread. In this C# version, a delegate function is the timer handler.
